@@ -1,2 +1,3 @@
 Frontend workflow demonstration
 Test automatic Done transition
+Test release state transition v3
